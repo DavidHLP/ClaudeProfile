@@ -40,7 +40,7 @@
   "devDependencies": {
     "@bcoe/v8-coverage": "^1.0.2",
     "@types/inquirer": "^9.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/tar-fs": "^2.0.4",
     "expect": "29.7.0",
     "istanbul-lib-coverage": "^3.2.2",
