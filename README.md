@@ -12,6 +12,8 @@ Claude Code 配置文件管理器 - 交互式管理多 API 配置
 
 ## 安装
 
+需要 Node.js 22.0.0 或更新版本。使用 Node.js 18 或 20 的用户需先升级 Node.js，再安装或升级 ClaudeProfile。
+
 ### 从 npm 安装（全局）
 
 ```bash
